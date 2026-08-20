@@ -37,7 +37,7 @@ export default function Login({ onLogin }) {
           {/* Header */}
           <div className="text-center mb-10">
             <div className="text-6xl mb-4">📚</div>
-            <h1 className="text-4xl font-bold text-green-700 mb-2">LibraryHub</h1>
+            <h1 className="text-4xl font-bold text-green-700 mb-2">E-Library</h1>
             <p className="text-gray-600 text-lg">Your Digital Library</p>
           </div>
 

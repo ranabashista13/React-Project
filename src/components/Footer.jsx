@@ -11,11 +11,11 @@ export default function Footer() {
         <div className="grid md:grid-cols-4 gap-12 mb-12">
           {/* About Section */}
           <div>
-            <h3 className="text-2xl font-bold text-green-400 mb-4">📚 LibraryHub</h3>
+            <h3 className="text-2xl font-bold text-green-400 mb-4">📚 E-Library</h3>
             <p className="text-gray-400 mb-4">
               Your digital library management system. Explore thousands of books and manage your reading collection effortlessly.
             </p>
-            <p className="text-xs text-gray-500">© {currentYear} LibraryHub. All rights reserved.</p>
+            <p className="text-xs text-gray-500">© {currentYear} E-Library. All rights reserved.</p>
           </div>
 
           {/* Quick Links */}
@@ -91,7 +91,7 @@ export default function Footer() {
               <li className="flex items-center space-x-3">
                 <Phone size={18} className="text-green-400 flex-shrink-0" />
                 <a href="tel:+977123456789" className="text-gray-400 hover:text-green-400">
-                  +977 (1) 2345-6789
+                  +977 9749423315
                 </a>
               </li>
             </ul>
@@ -138,7 +138,7 @@ export default function Footer() {
 
           {/* Bottom Text */}
           <div className="text-center text-gray-500 text-sm border-t border-gray-700 pt-8">
-            <p>Made with 💚 for book lovers everywhere | LibraryHub {currentYear}</p>
+            <p>Made with 💚 for book lovers everywhere | E-Library {currentYear}</p>
           </div>
         </div>
       </div>
